@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly Bank</title>
+    <link rel="stylesheet" href="home1.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/bank logo.png">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/bank logo.png" alt="Transport Logo" class="logo-img">
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item home-dropdown">
+                    <a href="index.html" class="nav-link">Home1</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="home1.html" class="dropdown-link">Home2</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="service.html" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="dash.html" class="nav-link">Dashboard</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link">Create Account</a>
+                </li>
+            </ul>
+
+            <!-- Hamburger Menu -->
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-circle hero-circle-1"></div>
+            <div class="hero-circle hero-circle-2"></div>
+        </div>
+
+        <div class="container hero-inner">
+            <div class="hero-content fade-in-up">
+                <div class="hero-badge">
+                    <span class="hero-badge-icon">⭐</span>
+                    <span class="hero-badge-text">Rated #1 Digital Bank 2024</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Modern Banking for the
+                    <span class="hero-title-highlight">Modern World</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Experience banking without the hassle. No hidden fees, higher interest rates,
+                    and everything you need in one powerful app.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="login.html" class="btn btn-primary-pill hero-btn">
+                        Get Started Free
+                        <span class="btn-icon">→</span>
+                    </a>
+                    <a href="404.html" class="btn btn-outline-pill hero-btn">
+                        <span class="btn-icon">▶</span>
+                        Watch Video
+                    </a>
+                </div>
+
+                <div class="hero-metrics">
+                    <div class="hero-metric">
+                        <p class="hero-metric-value">4.5%</p>
+                        <p class="hero-metric-label">Savings APY</p>
+                    </div>
+                    <div class="hero-metric-separator"></div>
+                    <div class="hero-metric">
+                        <p class="hero-metric-value">$0</p>
+                        <p class="hero-metric-label">Monthly Fees</p>
+                    </div>
+                    <div class="hero-metric-separator"></div>
+                    <div class="hero-metric">
+                        <p class="hero-metric-value">3M+</p>
+                        <p class="hero-metric-label">Happy Users</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual desktop-only fade-in-up">
+                <div class="hero-visual-wrapper">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600"
+                        alt="People using banking app" class="hero-image" />
+
+                    <!-- Floating card 1 -->
+                    <div class="floating-card floating-card-1">
+                        <div class="floating-card-icon floating-card-icon-green">📈</div>
+                        <div>
+                            <p class="floating-card-label">Total Balance</p>
+                            <p class="floating-card-value">$48,295.00</p>
+                        </div>
+                    </div>
+
+                    <!-- Floating card 2 -->
+                    <div class="floating-card floating-card-2">
+                        <div class="floating-card-icon floating-card-icon-white">✓</div>
+                        <div>
+                            <p class="floating-card-label floating-card-label-light">Payment Received</p>
+                            <p class="floating-card-value floating-card-value-light">+$2,450.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Bar -->
+    <section class="benefits-bar">
+        <div class="container benefits-grid">
+            <div class="benefit-item fade-in-up">
+                <div class="benefit-icon">🛡️</div>
+                <div>
+                    <p class="benefit-title">FDIC Insured</p>
+                    <p class="benefit-text">Your deposits are protected up to $250,000</p>
+                </div>
+            </div>
+            <div class="benefit-item fade-in-up">
+                <div class="benefit-icon">⚡</div>
+                <div>
+                    <p class="benefit-title">Instant Transfers</p>
+                    <p class="benefit-text">Send money in seconds, not days</p>
+                </div>
+            </div>
+            <div class="benefit-item fade-in-up">
+                <div class="benefit-icon">🌐</div>
+                <div>
+                    <p class="benefit-title">Global Access</p>
+                    <p class="benefit-text">Use your card in 200+ countries fee-free</p>
+                </div>
+            </div>
+            <div class="benefit-item fade-in-up">
+                <div class="benefit-icon">🎧</div>
+                <div>
+                    <p class="benefit-title">24/7 Support</p>
+                    <p class="benefit-text">Real humans ready to help anytime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <span class="section-tag section-tag-green">Our Products</span>
+                <h2 class="section-title">Everything You Need in One Place</h2>
+                <p class="section-subtitle">
+                    From everyday banking to long-term investments, we've got you covered with competitive
+                    rates and modern features.
+                </p>
+            </div>
+
+            <div class="card-grid products-grid">
+                <!-- Product 1 -->
+                <article class="card product-card fade-in-up">
+                    <div class="card-top">
+                        <div class="card-icon product-icon">👛</div>
+                        <span class="product-badge">No Monthly Fee</span>
+                    </div>
+                    <h3 class="card-title">Checking Account</h3>
+                    <p class="card-text">
+                        Zero-fee checking with unlimited transactions and early direct deposit.
+                    </p>
+                    <a href="login.html" class="card-link">
+                        Learn More <span>›</span>
+                    </a>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="card product-card fade-in-up">
+                    <div class="card-top">
+                        <div class="card-icon product-icon">🐷</div>
+                        <span class="product-badge">4.5% APY</span>
+                    </div>
+                    <h3 class="card-title">High-Yield Savings</h3>
+                    <p class="card-text">
+                        Earn more with our industry-leading interest rates on your savings.
+                    </p>
+                    <a href="login.html" class="card-link">
+                        Learn More <span>›</span>
+                    </a>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="card product-card fade-in-up">
+                    <div class="card-top">
+                        <div class="card-icon product-icon">💳</div>
+                        <span class="product-badge">3% Cashback</span>
+                    </div>
+                    <h3 class="card-title">Rewards Credit Card</h3>
+                    <p class="card-text">
+                        Earn unlimited cashback on every purchase with no annual fee.
+                    </p>
+                    <a href="login.html" class="card-link">
+                        Learn More <span>›</span>
+                    </a>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="card product-card fade-in-up">
+                    <div class="card-top">
+                        <div class="card-icon product-icon">🏢</div>
+                        <span class="product-badge">From 5.99% APR</span>
+                    </div>
+                    <h3 class="card-title">Home Mortgage</h3>
+                    <p class="card-text">
+                        Competitive rates and flexible terms for your dream home.
+                    </p>
+                    <a href="login.html" class="card-link">
+                        Learn More <span>›</span>
+                    </a>
+                </article>
+
+                <!-- Product 5 -->
+                <article class="card product-card fade-in-up">
+                    <div class="card-top">
+                        <div class="card-icon product-icon">📈</div>
+                        <span class="product-badge">Expert Managed</span>
+                    </div>
+                    <h3 class="card-title">Investment Accounts</h3>
+                    <p class="card-text">
+                        Build wealth with our diversified portfolio options.
+                    </p>
+                    <a href="login.html" class="card-link">
+                        Learn More <span>›</span>
+                    </a>
+                </article>
+
+                <!-- Product 6 -->
+                <article class="card product-card fade-in-up">
+                    <div class="card-top">
+                        <div class="card-icon product-icon">%</div>
+                        <span class="product-badge">From 6.99% APR</span>
+                    </div>
+                    <h3 class="card-title">Personal Loans</h3>
+                    <p class="card-text">
+                        Quick approval loans for any purpose with fixed rates.
+                    </p>
+                    <a href="login.html" class="card-link">
+                        Learn More <span>›</span>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-soft">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <span class="section-tag section-tag-green">How It Works</span>
+                <h2 class="section-title">Open Your Account in Minutes</h2>
+                <p class="section-subtitle">
+                    Getting started is easy. Follow these simple steps and start banking smarter today.
+                </p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card fade-in-up">
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">Sign Up Online</h3>
+                    <p class="step-text">
+                        Complete our simple 5-minute application process from anywhere.
+                    </p>
+                </div>
+
+                <div class="step-card fade-in-up">
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">Verify Identity</h3>
+                    <p class="step-text">
+                        Quick identity verification using your phone camera.
+                    </p>
+                </div>
+
+                <div class="step-card fade-in-up">
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">Fund Your Account</h3>
+                    <p class="step-text">
+                        Transfer funds or set up direct deposit instantly.
+                    </p>
+                </div>
+
+                <div class="step-card fade-in-up">
+                    <div class="step-number">04</div>
+                    <h3 class="step-title">Start Banking</h3>
+                    <p class="step-text">
+                        Enjoy all features with your new debit card and app access.
+                    </p>
+                </div>
+            </div>
+
+            <div class="steps-cta">
+                <a href="login.html" class="btn btn-primary-pill">
+                    Start Your Application <span class="btn-icon">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile App Section -->
+    <section class="section section-dark">
+        <div class="container mobile-app-grid">
+            <div class="mobile-app-text fade-in-up">
+                <span class="section-tag section-tag-emerald">Mobile Banking</span>
+                <h2 class="section-title section-title-light">Your Bank in Your Pocket</h2>
+                <p class="section-subtitle section-subtitle-light">
+                    Our award-winning mobile app puts the power of banking at your fingertips. Manage
+                    accounts, transfer money, and track spending from anywhere.
+                </p>
+
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <span>Deposit checks with your camera</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <span>Real-time spending notifications</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <span>Freeze/unfreeze cards instantly</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <span>Send money to friends for free</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-check">✓</div>
+                        <span>Set savings goals and track progress</span>
+                    </div>
+                </div>
+
+                <div class="store-buttons">
+                    <a href="404.html" class="btn btn-light store-btn">
+                         App Store
+                    </a>
+                    <a href="404.html" class="btn btn-light store-btn">
+                        ▶ Google Play
+                    </a>
+                </div>
+            </div>
+
+            <div class="mobile-app-image-wrap fade-in-up">
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=350" alt="Mobile banking app"
+                    class="mobile-app-image" />
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+        <div class="container cta-center fade-in-up">
+            <h2 class="section-title">
+                Ready to Switch to Better Banking?
+            </h2>
+            <p class="section-subtitle">
+                Join 3 million+ customers who've made the switch. Open your free account in minutes.
+            </p>
+            <a href="login.html" class="btn btn-primary-pill hero-btn">
+                Open Free Account <span class="btn-icon">→</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+    <div class="footer-inner">
+
+      <!-- Brand Info -->
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-link">
+          <img src="assets/bank logo.png" alt="Agency Logo" class="footer-logo">
+        </a>
+
+        <p class="footer-text">
+
+          The banking industry plays a vital role in strengthening economic growth by providing secure financial
+          services, efficient payment systems, and access to credit. Modern banks focus on delivering seamless digital
+          experiences, from mobile banking to real-time transfers, ensuring convenience and trust for customers. With
+          advanced security, data-driven insights, and personalized financial solutions, the industry continues to
+          evolve rapidly.
+        </p>
+
+        <div class="footer-subscribe">
+          <p class="subscribe-label">🚀 Grow With Our Investing Marketing Tips</p>
+
+          <form class="subscribe-form" onsubmit="return checkEmail(event)">
+            <input id="emailInput" type="email" placeholder="Enter your email address" class="subscribe-input">
+            <button type="button" class="subscribe-button" onclick="go404()">Subscribe</button>
+            <script> function go404() {
+                window.location.href = "404.html";
+              }
+            </script>
+
+          </form>
+
+          <script>
+            function checkEmail(event) {
+              const email = document.getElementById("emailInput").value;
+              if (email.trim() === "") {
+                alert("Please enter your email.");
+                return false;
+              }
+              window.location.href = "thanks.html";
+              return false;
+            }
+          </script>
+
+          <p class="subscribe-hint">
+            No spam. Only high-value insights, case studies, and growth hacks.
+          </p>
+        </div>
+      </div>
+
+      <!-- Footer Links -->
+      <div class="footer-columns">
+
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="404.html">Mobile Banking </a></li>
+            <li><a href="404.html">Personal Loans</a></li>
+            <li><a href="404.html">Vehicle Loans</a></li>
+            <li><a href="404.html">Low rates and fees</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="404.html"> Mobile Banking Application</a></li>
+            <li><a href="404.html">24x7 Support</a></li>
+            <li><a href="404.html">Guides & Tutorials</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+
+      <div class="footer-bottom-left">
+        <p>© 2025 Stackly Bank. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="404.html">Privacy Policy</a>
+          <span>•</span>
+          <a href="404.html">Terms & Conditions</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-right">
+        <div class="social-icons">
+          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+              class="social-icon"></a>
+          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+              class="social-icon"></a>
+          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png"
+              class="social-icon"></a>
+          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png"
+              class="social-icon"></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
