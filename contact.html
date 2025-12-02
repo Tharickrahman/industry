@@ -5,11 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stackly Bank</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+   
     <link rel="stylesheet" href="contact.css">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/bank logo.png">
+    
+
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer-when-downgrade">
+
 </head>
 
 <body>
@@ -58,235 +60,244 @@
         </div>
     </nav>
 
-<!-- ================= HERO ================= -->
-<section class="hero">
-    <div class="hero-inner">
-        <h1>Contact Us</h1>
-        <p>We’re here to help. Reach out through any channel or send us a message.</p>
-    </div>
-</section>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="hero-inner">
+            <h1>Contact Us</h1>
+            <p>We’re here to help. Reach out through any channel or send us a message.</p>
+        </div>
+    </section>
 
 
-<!-- ================= CONTACT CARDS ================= -->
-<section class="contact-cards">
-    <div class="container grid-4" id="infoCards">
-        <!-- Cards inserted by JS -->
-    </div>
-</section>
+    <!-- ================= CONTACT CARDS ================= -->
+    <section class="contact-cards">
+        <div class="container grid-4" id="infoCards">
+            <!-- Cards inserted by JS -->
+        </div>
+    </section>
 
 
-<!-- ================= CONTACT FORM + BRANCHES ================= -->
-<section class="main-section">
-    <div class="container grid-2">
+    <!-- ================= CONTACT FORM + BRANCHES ================= -->
+    <section class="main-section">
+        <div class="container grid-2">
 
-        <!-- Contact Form -->
-        <div class="card" id="formContainer">
-            <h2>Send Us a Message</h2>
-            <p class="subtext">We will respond within 24 hours.</p>
+            <!-- Contact Form -->
+            <div class="card" id="formContainer">
+                <h2>Send Us a Message</h2>
+                <p class="subtext">We will respond within 24 hours.</p>
 
-            <!-- Success Message -->
-            <div id="successMessage" class="success-box hidden">
-                <div class="success-icon"><i data-lucide="check"></i></div>
-                <h3>Message Sent!</h3>
-                <p>Thank you for contacting us. We'll get back to you shortly.</p>
-                <button id="sendAgainBtn" class="btn ghost">Send Another Message</button>
+                <!-- Success Message -->
+                <div id="successMessage" class="success-box hidden">
+                    <div class="success-icon"><i data-lucide="check"></i></div>
+                    <h3>Message Sent!</h3>
+                    <p>Thank you for contacting us. We'll get back to you shortly.</p>
+                    <button id="sendAgainBtn" class="btn ghost">Send Another Message</button>
+                </div>
+
+                <!-- Form -->
+                <form id="contactForm" class="form hidden">
+                    <div class="grid-2">
+                        <div>
+                            <label>First Name</label>
+                            <input type="text" id="firstName" required>
+                        </div>
+                        <div>
+                            <label>Last Name</label>
+                            <input type="text" id="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="grid-2">
+                        <div>
+                            <label>Email Address</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div>
+                            <label>Phone Number</label>
+                            <input type="tel" id="phone">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label>Subject</label>
+                        <select id="subject">
+                            <option value="">Select a topic</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="accounts">Account Questions</option>
+                            <option value="loans">Loans & Mortgages</option>
+                            <option value="cards">Credit Cards</option>
+                            <option value="investments">Investments</option>
+                            <option value="complaints">Complaints</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Message</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+
+                    <button id="submitBtn" class="btn primary full">Send Message</button>
+                </form>
             </div>
 
-            <!-- Form -->
-            <form id="contactForm" class="form hidden">
-                <div class="grid-2">
-                    <div>
-                        <label>First Name</label>
-                        <input type="text" id="firstName" required>
-                    </div>
-                    <div>
-                        <label>Last Name</label>
-                        <input type="text" id="lastName" required>
-                    </div>
+            <!-- Branch Locations -->
+            <div class="card">
+                <h2>Our Branch Locations</h2>
+                <p class="subtext">Find us across the country.</p>
+
+                <div id="branchList" class="branches">
+                    <!-- Branches inserted by JS -->
                 </div>
 
-                <div class="grid-2">
-                    <div>
-                        <label>Email Address</label>
-                        <input type="email" id="email" required>
-                    </div>
-                    <div>
-                        <label>Phone Number</label>
-                        <input type="tel" id="phone">
-                    </div>
+                <div id="map" class="map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10035252.95855127!2d73.68753641917323!3d10.909433188028508!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c5b4e5d7b0f3%3A0xb3c465bbfc69f3e5!2sTamil%20Nadu!5e0!3m2!1sen!2sin!4v1706806500000!5m2!1sen!2sin"
+                        width="100%" height="100%" style="border:0; border-radius: 12px;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
                 </div>
 
-                <div>
-                    <label>Subject</label>
-                    <select id="subject">
-                        <option value="">Select a topic</option>
-                        <option value="general">General Inquiry</option>
-                        <option value="accounts">Account Questions</option>
-                        <option value="loans">Loans & Mortgages</option>
-                        <option value="cards">Credit Cards</option>
-                        <option value="investments">Investments</option>
-                        <option value="complaints">Complaints</option>
-                        <option value="other">Other</option>
-                    </select>
-                </div>
+                <button class="btn ghost full">Find All Branches</button>
 
-                <div>
-                    <label>Message</label>
-                    <textarea id="message" rows="5" required></textarea>
-                </div>
+                <h3 class="follow-title">Follow Us</h3>
 
-                <button id="submitBtn" class="btn primary full">Send Message</button>
-            </form>
+            </div>
         </div>
+    </section>
 
-        <!-- Branch Locations -->
-        <div class="card">
-            <h2>Our Branch Locations</h2>
-            <p class="subtext">Find us across the country.</p>
 
-            <div id="branchList" class="branches">
-                <!-- Branches inserted by JS -->
+    <!-- ================= FAQ ================= -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="faq-title">Frequently Asked Questions</h2>
+
+            <div id="faqList" class="faq-list">
+                <!-- FAQ inserted by JS -->
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+
+            <!-- Brand Info -->
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo-link">
+                    <img src="assets/bank logo.png" alt="Agency Logo" class="footer-logo">
+                </a>
+
+                <p class="footer-text">
+
+                    The banking industry plays a vital role in strengthening economic growth by providing secure
+                    financial
+                    services, efficient payment systems, and access to credit. Modern banks focus on delivering seamless
+                    digital
+                    experiences, from mobile banking to real-time transfers, ensuring convenience and trust for
+                    customers. With
+                    advanced security, data-driven insights, and personalized financial solutions, the industry
+                    continues to
+                    evolve rapidly.
+                </p>
+
+                <div class="footer-subscribe">
+                    <p class="subscribe-label">🚀 Grow With Our Investing Marketing Tips</p>
+
+                    <form class="subscribe-form" onsubmit="return checkEmail(event)">
+                        <input id="emailInput" type="email" placeholder="Enter your email address"
+                            class="subscribe-input">
+                        <button type="button" class="subscribe-button" onclick="go404()">Subscribe</button>
+                        <script> function go404() {
+                                window.location.href = "404.html";
+                            }
+                        </script>
+
+                    </form>
+
+                    <script>
+                        function checkEmail(event) {
+                            const email = document.getElementById("emailInput").value;
+                            if (email.trim() === "") {
+                                alert("Please enter your email.");
+                                return false;
+                            }
+                            window.location.href = "thanks.html";
+                            return false;
+                        }
+                    </script>
+
+                    <p class="subscribe-hint">
+                        No spam. Only high-value insights, case studies, and growth hacks.
+                    </p>
+                </div>
             </div>
 
-            <div id="map" class="map" aria-label="Branch map">
-                <!-- Replace src with your preferred map embed or use JS to load dynamic map -->
-                <iframe src="https://www.google.com/maps?q=New+York&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <!-- Footer Links -->
+            <div class="footer-columns">
+
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="404.html">Mobile Banking </a></li>
+                        <li><a href="404.html">Personal Loans</a></li>
+                        <li><a href="404.html">Vehicle Loans</a></li>
+                        <li><a href="404.html">Low rates and fees</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="service.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="404.html"> Mobile Banking Application</a></li>
+                        <li><a href="404.html">24x7 Support</a></li>
+                        <li><a href="404.html">Guides & Tutorials</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+
+            <div class="footer-bottom-left">
+                <p>© 2025 Stackly Bank. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="404.html">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="404.html">Terms & Conditions</a>
+                </div>
             </div>
 
-            <button class="btn ghost full">Find All Branches</button>
-
-            <h3 class="follow-title">Follow Us</h3>
-           
+            <div class="footer-bottom-right">
+                <div class="social-icons">
+                    <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+                            class="social-icon"></a>
+                    <a href="404.html" target="_blank"><img
+                            src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" class="social-icon"></a>
+                    <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png"
+                            class="social-icon"></a>
+                    <a href="404.html" target="_blank"><img
+                            src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" class="social-icon"></a>
+                </div>
+            </div>
         </div>
-    </div>
-</section>
-
-
-<!-- ================= FAQ ================= -->
-<section class="faq">
-    <div class="container">
-        <h2 class="faq-title">Frequently Asked Questions</h2>
-
-        <div id="faqList" class="faq-list">
-            <!-- FAQ inserted by JS -->
-        </div>
-    </div>
-</section>
-
-
-<!-- ================= FOOTER ================= -->
-
-   <footer class="site-footer">
-    <div class="footer-inner">
-
-      <!-- Brand Info -->
-      <div class="footer-brand">
-        <a href="index.html" class="footer-logo-link">
-          <img src="assets/bank logo.png" alt="Agency Logo" class="footer-logo">
-        </a>
-
-        <p class="footer-text">
-
-          The banking industry plays a vital role in strengthening economic growth by providing secure financial
-          services, efficient payment systems, and access to credit. Modern banks focus on delivering seamless digital
-          experiences, from mobile banking to real-time transfers, ensuring convenience and trust for customers. With
-          advanced security, data-driven insights, and personalized financial solutions, the industry continues to
-          evolve rapidly.
-        </p>
-
-        <div class="footer-subscribe">
-          <p class="subscribe-label">🚀 Grow With Our Investing Marketing Tips</p>
-
-          <form class="subscribe-form" onsubmit="return checkEmail(event)">
-            <input id="emailInput" type="email" placeholder="Enter your email address" class="subscribe-input">
-            <button type="button" class="subscribe-button" onclick="go404()">Subscribe</button>
-            <script> function go404() {
-                window.location.href = "404.html";
-              }
-            </script>
-
-          </form>
-
-          <script>
-            function checkEmail(event) {
-              const email = document.getElementById("emailInput").value;
-              if (email.trim() === "") {
-                alert("Please enter your email.");
-                return false;
-              }
-              window.location.href = "thanks.html";
-              return false;
-            }
-          </script>
-
-          <p class="subscribe-hint">
-            No spam. Only high-value insights, case studies, and growth hacks.
-          </p>
-        </div>
-      </div>
-
-      <!-- Footer Links -->
-      <div class="footer-columns">
-
-        <div class="footer-column">
-          <h3>Services</h3>
-          <ul>
-            <li><a href="404.html">Mobile Banking </a></li>
-            <li><a href="404.html">Personal Loans</a></li>
-            <li><a href="404.html">Vehicle Loans</a></li>
-            <li><a href="404.html">Low rates and fees</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-column">
-          <h3>Company</h3>
-          <ul>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="service.html">Services</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-column">
-          <h3>Resources</h3>
-          <ul>
-            <li><a href="404.html"> Mobile Banking Application</a></li>
-            <li><a href="404.html">24x7 Support</a></li>
-            <li><a href="404.html">Guides & Tutorials</a></li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- Bottom -->
-    <div class="footer-bottom">
-
-      <div class="footer-bottom-left">
-        <p>© 2025 Stackly Bank. All rights reserved.</p>
-        <div class="footer-legal">
-          <a href="404.html">Privacy Policy</a>
-          <span>•</span>
-          <a href="404.html">Terms & Conditions</a>
-        </div>
-      </div>
-
-      <div class="footer-bottom-right">
-        <div class="social-icons">
-          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
-              class="social-icon"></a>
-          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
-              class="social-icon"></a>
-          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png"
-              class="social-icon"></a>
-          <a href="404.html" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png"
-              class="social-icon"></a>
-        </div>
-      </div>
-    </div>
-  </footer>
+    </footer>
 
 
     <script src="script.js"></script>
-</body>     
+</body>
+
 </html>
