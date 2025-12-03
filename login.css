@@ -115,6 +115,40 @@ input[type="date"] {
   cursor: pointer;
   font-size: 16px;
 }
+.signin-area {
+  padding: 20px; /* Adds padding inside the container */
+  margin: 20px auto; /* Adds space around the container */
+  max-width: 400px; /* You can adjust this value based on the desired width */
+  text-align: center; /* Centers the content inside the div */
+  background-color: #f9f9f9; /* Optional: Add a background color for visual separation */
+  border-radius: 8px; /* Optional: Adds rounded corners */
+}
+
+.signin-text {
+  font-size: 16px;
+  color: #333;
+}
+
+.btn-outline {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 14px;
+  border: 2px solid #007bff;
+  color: #007bff;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline.small {
+  font-size: 12px; /* Adjust the size if needed */
+}
+
+.btn-outline:hover {
+  background-color: #007bff;
+  color: white;
+  border-color: #0056b3;
+}
 
 .btn-outline {
   background: white;
