@@ -20,7 +20,7 @@
       <div class="brand-icon">
         <i data-lucide="landmark"></i>
       </div>
-      <span class="brand-title">Stackly Bank Demo Demo</span>
+     
     </a>
 
     <div class="signin-area">
@@ -30,232 +30,98 @@
   </div>
 </header>
 
+
 <div class="container">
 
-  <!-- BACK TO HOME BUTTON -->
+  <!-- Back Button -->
   <div class="back-to-home">
-    <a href="index.html" class="btn-back-home">
-      <span class="back-arrow">←</span>
-      <span class="back-text">Back to Home</span>
-    </a>
+    <a href="index.html" class="btn-back-home">← Back to Home</a>
   </div>
 
-  <!-- STEP PROGRESS -->
+  <!-- Step Progress -->
   <div id="progressSection">
     <div class="progress-top">
       <span id="stepCount">Step 1 of 4</span>
-      <span id="stepPercent" class="blue-text">25% Complete</span>
+      <span id="stepPercent">25% Complete</span>
     </div>
 
     <div class="progress-bar">
       <div id="progressFill"></div>
     </div>
-
-    <!-- Step Indicators -->
-    <div class="step-indicators">
-      <div class="step-item" data-step="1">1</div>
-      <div class="step-line"></div>
-      <div class="step-item" data-step="2">2</div>
-      <div class="step-line"></div>
-      <div class="step-item" data-step="3">3</div>
-      <div class="step-line"></div>
-      <div class="step-item" data-step="4">4</div>
-    </div>
   </div>
 
-  <!-- STEP CONTENT AREA -->
+  <!-- Step Wrapper -->
   <div id="stepWrapper">
 
-    <!-- STEP 1: ACCOUNT TYPE -->
+    <!-- STEP 1 -->
     <section class="step-page active" id="step1">
-      <h1 class="title">Choose Your Account Type</h1>
-      <p class="subtitle">Select the account that best fits your needs</p>
-      <p class="subtitle" style="color:#b45309;">Demo onboarding flow – please use sample data only.</p>
+      <h1>Choose Account Type</h1>
 
       <div class="account-type-grid">
-
-        <label class="account-card" data-value="checking">
-          <input type="radio" name="accountType" value="checking" checked>
-          <div class="icon-wrap"><i data-lucide="wallet"></i></div>
+        <label class="account-card">
+          <input type="radio" name="accountType" checked>
           <h3>Checking Account</h3>
-          <p class="small">Everyday banking with no monthly fees</p>
-          <ul>
-            <li><i data-lucide="check"></i>No minimum balance</li>
-            <li><i data-lucide="check"></i>Free debit card</li>
-            <li><i data-lucide="check"></i>Early direct deposit</li>
-          </ul>
+          <p>Everyday banking with no fees</p>
         </label>
 
-        <label class="account-card" data-value="savings">
-          <input type="radio" name="accountType" value="savings">
-          <div class="icon-wrap"><i data-lucide="piggy-bank"></i></div>
-          <h3>High-Yield Savings</h3>
-          <p class="small">Earn 4.5% APY on your savings</p>
-          <ul>
-            <li><i data-lucide="check"></i>4.5% APY</li>
-            <li><i data-lucide="check"></i>No fees</li>
-            <li><i data-lucide="check"></i>Easy transfers</li>
-          </ul>
+        <label class="account-card">
+          <input type="radio" name="accountType">
+          <h3>Savings Account</h3>
+          <p>Earn high interest on savings</p>
         </label>
-
-        <label class="account-card" data-value="both">
-          <input type="radio" name="accountType" value="both">
-          <div class="icon-wrap"><i data-lucide="credit-card"></i></div>
-          <h3>Checking + Savings</h3>
-          <p class="small">Best of both worlds</p>
-          <ul>
-            <li><i data-lucide="check"></i>All checking benefits</li>
-            <li><i data-lucide="check"></i>High-yield savings</li>
-            <li><i data-lucide="check"></i>Automatic savings rules</li>
-          </ul>
-        </label>
-
       </div>
 
-      <div class="next-btn-wrap">
-        <button class="btn-primary large" onclick="nextStep()">Continue →</button>
-      </div>
+      <button class="btn-primary large" onclick="nextStep()">Continue →</button>
     </section>
 
-    <!-- STEP 2: PERSONAL INFO -->
+    <!-- STEP 2 -->
     <section class="step-page" id="step2">
-      <h1 class="title">Personal Information</h1>
-      <p class="subtitle">Tell us about yourself</p>
+      <h1>Personal Information</h1>
 
-      <div class="form-grid">
-        <div>
-          <label>First Name</label>
-          <input type="text" id="firstName" placeholder="John">
-        </div>
+      <label>First Name</label>
+      <input type="text" id="firstName">
 
-        <div>
-          <label>Last Name</label>
-          <input type="text" id="lastName" placeholder="Doe">
-        </div>
-      </div>
+      <label>Last Name</label>
+      <input type="text" id="lastName">
 
-      <div class="form-grid">
-        <div>
-          <label>Email Address</label>
-          <input type="email" id="email" placeholder="john@example.com">
-        </div>
-
-        <div>
-          <label>Phone Number</label>
-          <input type="tel" id="phone" placeholder="(555) 123-4567">
-        </div>
-      </div>
-
-      <div class="form-grid">
-        <div>
-          <label>Date of Birth</label>
-          <input type="date" id="dob">
-        </div>
-
-        <div>
-          <label>Demo ID (do not use your real number)</label>
-          <input type="password" id="ssn" placeholder="XXX-XX-XXXX">
-          <small class="info"><i data-lucide="shield"></i> Demo only – no data is sent to a server.</small>
-        </div>
-      </div>
-
-      <div class="btn-row">
-        <button class="btn-outline large" onclick="prevStep()">← Back</button>
-        <button class="btn-primary large" onclick="nextStep()">Continue →</button>
-      </div>
+      <button class="btn-outline large" onclick="prevStep()">← Back</button>
+      <button class="btn-primary large" onclick="nextStep()">Continue →</button>
     </section>
 
-    <!-- STEP 3: ADDRESS -->
+    <!-- STEP 3 -->
     <section class="step-page" id="step3">
-      <h1 class="title">Your Address</h1>
-      <p class="subtitle">Where should we send your debit card?</p>
+      <h1>Address Details</h1>
 
-      <div>
-        <label>Street Address</label>
-        <input type="text" id="address" placeholder="123 Main Street">
-      </div>
+      <label>Street Address</label>
+      <input type="text">
 
-      <div class="form-grid">
-        <div>
-          <label>City</label>
-          <input type="text" id="city" placeholder="New York">
-        </div>
+      <label>City</label>
+      <input type="text">
 
-        <div>
-          <label>State</label>
-          <input type="text" id="state" placeholder="NY">
-        </div>
-
-        <div>
-          <label>ZIP Code</label>
-          <input type="text" id="zip" placeholder="10001">
-        </div>
-      </div>
-
-      <div class="btn-row">
-        <button class="btn-outline large" onclick="prevStep()">← Back</button>
-        <button class="btn-primary large" onclick="nextStep()">Continue →</button>
-      </div>
+      <button class="btn-outline large" onclick="prevStep()">← Back</button>
+      <button class="btn-primary large" onclick="nextStep()">Continue →</button>
     </section>
 
-    <!-- STEP 4: PASSWORD -->
+    <!-- STEP 4 -->
     <section class="step-page" id="step4">
-      <h1 class="title">Create Your Password</h1>
-      <p class="subtitle">Secure your account with a strong password</p>
+      <h1>Create Password</h1>
 
-      <div class="password-field">
-        <label>Password</label>
-        <input type="password" id="password">
-        <button class="toggle-pass" onclick="togglePassword()">
-          <i data-lucide="eye"></i>
-        </button>
-      </div>
+      <label>Password</label>
+      <input type="password">
 
-      <div class="password-field">
-        <label>Confirm Password</label>
-        <input type="password" id="confirmPassword">
-      </div>
+      <label>Confirm Password</label>
+      <input type="password">
 
-      <div class="requirements">
-        <p>Password Requirements:</p>
-        <ul>
-          <li><i data-lucide="check"></i>At least 8 characters</li>
-          <li><i data-lucide="check"></i>One uppercase letter</li>
-          <li><i data-lucide="check"></i>One lowercase letter</li>
-          <li><i data-lucide="check"></i>One number</li>
-          <li><i data-lucide="check"></i>One special character</li>
-        </ul>
-      </div>
-
-      <div class="checkbox-group">
-        <label><input type="checkbox" id="agreeTerms"> I agree to the Terms of Service & Account Agreement</label>
-        <label><input type="checkbox" id="agreePrivacy"> I agree to the Privacy Policy</label>
-        <label><input type="checkbox" id="updates" checked> I want to receive updates</label>
-      </div>
-
-      <div class="btn-row">
-        <button class="btn-outline large" onclick="prevStep()">← Back</button>
-        <button class="btn-primary large" id="submitBtn">Create Account</button>
-      </div>
+      <button class="btn-outline large" onclick="prevStep()">← Back</button>
+      <button class="btn-primary large">Create Account</button>
     </section>
 
-    <!-- STEP 5: SUCCESS -->
+    <!-- SUCCESS -->
     <section class="step-page" id="successPage">
-      <div class="success-icon"><i data-lucide="check-circle"></i></div>
-      <h1 class="title">Welcome to TrustBank Demo!</h1>
-      <p class="subtitle">Your account has been created successfully.</p>
+      <h1>Account Created!</h1>
+      <p>Your demo account is ready.</p>
 
-      <ul class="success-list">
-        <li><span class="tag">1</span> Download our app</li>
-        <li><span class="tag">2</span> Fund your account</li>
-        <li><span class="tag">3</span> Set up direct deposit</li>
-        <li><span class="tag">4</span> Order your debit card</li>
-      </ul>
-
-      <div class="btn-row center">
-        <a href="dashboard.html" class="btn-primary large">Go to Dashboard →</a>
-        <button class="btn-outline large">Download App</button>
-      </div>
+      <a href="dashboard.html" class="btn-primary large">Go to Dashboard →</a>
     </section>
 
   </div>
